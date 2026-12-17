@@ -1,0 +1,32 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Carpetas de compilación
+/build/
+/dist/
+/out/
+/target/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Temporales
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Otros IDE
+/.idea/
+/.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
